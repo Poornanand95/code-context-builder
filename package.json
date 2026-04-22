@@ -1,0 +1,11 @@
+{
+  "name": "context-builder",
+  "version": "0.1.0",
+  "description": "Local-only per-developer per-repo context SDK for development workflows.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --experimental-strip-types --test",
+    "cli": "node --experimental-strip-types src/cli.ts"
+  }
+}
