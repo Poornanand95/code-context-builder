@@ -7,7 +7,7 @@ This guide shows the fastest way to start using Context Builder locally.
 Run all commands from:
 
 ```bash
-/Users/poornanand.verma/Desktop/context_builder
+cd /Users/poornanand.verma/self-tech/code-context-builder
 ```
 
 ## 2. Check Node and npm
@@ -18,7 +18,7 @@ npm -v
 ```
 
 You should have:
-- Node.js installed
+- Node.js 22 or newer installed
 - npm installed
 
 ## 3. Understand where local data goes
@@ -87,6 +87,6 @@ npm run cli -- inspect stats --profile alice --repo-root .
 
 ## 10. Next guides
 
-- To verify everything is working, read [Run Tests](/Users/poornanand.verma/Desktop/context_builder/docs/guides/run-tests.md)
-- To learn the main commands, read [Use the CLI](/Users/poornanand.verma/Desktop/context_builder/docs/guides/use-the-cli.md)
-- To enable optional AI for only some developers, read [Optional AI Adapter](/Users/poornanand.verma/Desktop/context_builder/docs/guides/optional-ai-adapter.md)
+- To verify everything is working, read [Run Tests](./run-tests.md)
+- To learn the main commands, read [Use the CLI](./use-the-cli.md)
+- To enable optional AI for only some developers, read [Optional AI Adapter](./optional-ai-adapter.md)

@@ -1,0 +1,18 @@
+[
+  {
+    "query": "cli entrypoint",
+    "expectedTitles": ["src/cli.ts"]
+  },
+  {
+    "query": "sqlite storage implementation",
+    "expectedTitles": ["src/sqlite-store.ts"]
+  },
+  {
+    "query": "repository scanner",
+    "expectedTitles": ["src/scanner.ts"]
+  },
+  {
+    "query": "utility helpers",
+    "expectedTitles": ["src/utils.ts"]
+  }
+]

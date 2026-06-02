@@ -4,6 +4,9 @@
   "description": "Local-only per-developer per-repo context SDK for development workflows.",
   "type": "module",
   "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "test": "node --experimental-strip-types --test",
     "cli": "node --experimental-strip-types src/cli.ts"

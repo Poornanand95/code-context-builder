@@ -78,7 +78,13 @@ npm run cli -- export scope --profile alice --repo-root . --output ./context-exp
 
 ## 11. Run a benchmark
 
-Create a file like this:
+Use the example file in this repo:
+
+```bash
+./cases.json
+```
+
+Or create a custom file like this:
 
 ```json
 [

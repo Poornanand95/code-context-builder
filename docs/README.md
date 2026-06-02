@@ -8,20 +8,20 @@ Core principle:
 - The system should be useful even without AI embeddings.
 
 Recommended reading order:
-1. [Product Overview](/Users/poornanand.verma/Desktop/context_builder/docs/product-overview.md)
-2. [Architecture](/Users/poornanand.verma/Desktop/context_builder/docs/architecture.md)
-3. [Technical Design](/Users/poornanand.verma/Desktop/context_builder/docs/technical-design.md)
-4. [Storage and DB Design](/Users/poornanand.verma/Desktop/context_builder/docs/storage-and-db.md)
-5. [Retrieval Design](/Users/poornanand.verma/Desktop/context_builder/docs/retrieval-design.md)
-6. [Metrics and Validation](/Users/poornanand.verma/Desktop/context_builder/docs/metrics-and-validation.md)
-7. [Implementation Plan](/Users/poornanand.verma/Desktop/context_builder/docs/implementation-plan.md)
+1. [Product Overview](./product-overview.md)
+2. [Architecture](./architecture.md)
+3. [Technical Design](./technical-design.md)
+4. [Storage and DB Design](./storage-and-db.md)
+5. [Retrieval Design](./retrieval-design.md)
+6. [Metrics and Validation](./metrics-and-validation.md)
+7. [Implementation Plan](./implementation-plan.md)
 
 Step-by-step usage guides:
-- [Guides Index](/Users/poornanand.verma/Desktop/context_builder/docs/guides/README.md)
-- [Getting Started](/Users/poornanand.verma/Desktop/context_builder/docs/guides/getting-started.md)
-- [Run Tests](/Users/poornanand.verma/Desktop/context_builder/docs/guides/run-tests.md)
-- [Use the CLI](/Users/poornanand.verma/Desktop/context_builder/docs/guides/use-the-cli.md)
-- [Optional AI Adapter](/Users/poornanand.verma/Desktop/context_builder/docs/guides/optional-ai-adapter.md)
+- [Guides Index](./guides/README.md)
+- [Getting Started](./guides/getting-started.md)
+- [Run Tests](./guides/run-tests.md)
+- [Use the CLI](./guides/use-the-cli.md)
+- [Optional AI Adapter](./guides/optional-ai-adapter.md)
 
 Current recommendation:
 - Start with graph + hybrid retrieval.

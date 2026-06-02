@@ -37,17 +37,19 @@ test/   baseline tests
 ```
 
 Step-by-step guides live in:
-- [docs/guides/README.md](/Users/poornanand.verma/Desktop/context_builder/docs/guides/README.md)
-- [docs/guides/getting-started.md](/Users/poornanand.verma/Desktop/context_builder/docs/guides/getting-started.md)
-- [docs/guides/run-tests.md](/Users/poornanand.verma/Desktop/context_builder/docs/guides/run-tests.md)
-- [docs/guides/use-the-cli.md](/Users/poornanand.verma/Desktop/context_builder/docs/guides/use-the-cli.md)
-- [docs/guides/optional-ai-adapter.md](/Users/poornanand.verma/Desktop/context_builder/docs/guides/optional-ai-adapter.md)
+- [docs/guides/README.md](./docs/guides/README.md)
+- [docs/guides/getting-started.md](./docs/guides/getting-started.md)
+- [docs/guides/run-tests.md](./docs/guides/run-tests.md)
+- [docs/guides/use-the-cli.md](./docs/guides/use-the-cli.md)
+- [docs/guides/optional-ai-adapter.md](./docs/guides/optional-ai-adapter.md)
 
 ## Run Tests
 
 ```bash
 npm test
 ```
+
+Node.js 22+ is recommended because this project uses the Node built-in SQLite module and `--experimental-strip-types`.
 
 ## CLI Quickstart
 

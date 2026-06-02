@@ -5,7 +5,7 @@ This guide shows how to run and understand the test suite.
 ## 1. Go to the project root
 
 ```bash
-cd /Users/poornanand.verma/Desktop/context_builder
+cd /Users/poornanand.verma/self-tech/code-context-builder
 ```
 
 ## 2. Run all tests
@@ -41,7 +41,7 @@ Example outcome:
 
 Check these first:
 - Are you running from the project root?
-- Do `node -v` and `npm -v` work?
+- Are you on Node.js 22+ and does `node -v` and `npm -v` work?
 - Did you edit source files without updating docs or tests?
 
 ## 6. Re-run after changes
