@@ -6,3 +6,4 @@ dist/
 .env.*
 coverage/
 .nyc_output/
+/docs

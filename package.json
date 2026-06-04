@@ -9,6 +9,15 @@
   },
   "scripts": {
     "test": "node --experimental-strip-types --test",
-    "cli": "node --experimental-strip-types src/cli.ts"
+    "typecheck": "tsc --noEmit",
+    "cli": "node --experimental-strip-types src/cli.ts",
+    "db:inspect": "node --experimental-strip-types src/db-inspect.ts",
+    "cost:report": "node --experimental-strip-types src/cost-report.ts",
+    "context:bootstrap": "node --experimental-strip-types src/context-bootstrap.ts",
+    "context:watch": "node --experimental-strip-types src/context-watch.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "typescript": "^6.0.3"
   }
 }
